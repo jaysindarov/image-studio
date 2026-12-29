@@ -30,5 +30,5 @@ Put yourself anywhere: choose a photo, say where you want to be, and the AI make
 
 - AI pictures can contain mistakes, for example in hands, letters and faces.
 - Use photos of other people only if they agree.
-- The AI is FLUX 3 Image Klein. This FLUX Model is licensed by Black Forest Labs Inc. under the FLUX Kommunity License. Copyright Black Forest Labs Inc. The app shows the whole licence before the download. Luffy is not made or endorsed by Black Forest Labs.
+- Before you install Luffy AI, the app shows its terms, with the licence of the AI model it uses.
 - Saved AI pictures carry a mark that they were made with AI. You can turn it off when you save.
